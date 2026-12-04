@@ -1,0 +1,1740 @@
+{
+  "format": "ost-recorder/1",
+  "channel": "mehditdonc",
+  "episode": 85,
+  "streamTitle": "VOUS M'AVEZ MANQUÉ… LA FIN APPROCHE 👁️ | ÉPISODE 85 ZENKAI RP",
+  "streamStartedAt": "2026-12-03T20:40:56.895Z",
+  "exportedAt": "2026-12-04T02:14:02.188Z",
+  "events": [
+    {
+      "at": "0:02:26",
+      "muted": false,
+      "t": 146386,
+      "title": "Season 25 - Shotta's.",
+      "type": "pause",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 142.7,
+      "volume": 55
+    },
+    {
+      "at": "0:02:26",
+      "muted": false,
+      "t": 146387,
+      "title": "Season 25 - Shotta's.",
+      "type": "ended",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 142.7,
+      "volume": 55
+    },
+    {
+      "at": "0:02:26",
+      "muted": false,
+      "t": 146499,
+      "title": "Season 25 - Shotta's.",
+      "type": "play",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 0,
+      "volume": 66
+    },
+    {
+      "at": "0:02:28",
+      "muted": false,
+      "t": 148158,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "track",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 1.5,
+      "volume": 66
+    },
+    {
+      "at": "0:02:28",
+      "muted": false,
+      "t": 148684,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "volume",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 2.1,
+      "volume": 30
+    },
+    {
+      "at": "0:04:28",
+      "muted": false,
+      "t": 268706,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "volume",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 119.9,
+      "volume": 14
+    },
+    {
+      "at": "0:05:32",
+      "muted": false,
+      "t": 332024,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "pause",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 181.7,
+      "volume": 1
+    },
+    {
+      "at": "0:05:32",
+      "muted": false,
+      "t": 332025,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "ended",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 181.7,
+      "volume": 1
+    },
+    {
+      "at": "0:05:32",
+      "muted": false,
+      "t": 332148,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "play",
+      "videoId": "oNvUkDfFvho",
+      "videoTime": 0,
+      "volume": 1
+    },
+    {
+      "at": "0:05:33",
+      "muted": false,
+      "t": 333742,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "track",
+      "videoId": "oNvUkDfFvho",
+      "videoTime": 1.4,
+      "volume": 1
+    },
+    {
+      "at": "0:07:08",
+      "muted": false,
+      "t": 428609,
+      "title": "Fresh G - For The Team (Official Video) feat. Sheff G & Bankroll Buna",
+      "type": "volume",
+      "videoId": "oNvUkDfFvho",
+      "videoTime": 96.3,
+      "volume": 4
+    },
+    {
+      "at": "0:07:11",
+      "muted": false,
+      "t": 431213,
+      "title": "Fresh G - For The Team (Official Video) feat. Sheff G & Bankroll Buna",
+      "type": "volume",
+      "videoId": "oNvUkDfFvho",
+      "videoTime": 98.9,
+      "volume": 5
+    },
+    {
+      "at": "0:07:17",
+      "muted": false,
+      "t": 437030,
+      "title": "Fresh G - For The Team (Official Video) feat. Sheff G & Bankroll Buna",
+      "type": "pause",
+      "videoId": "oNvUkDfFvho",
+      "videoTime": 104.7,
+      "volume": 1
+    },
+    {
+      "at": "0:37:19",
+      "muted": false,
+      "t": 2239617,
+      "title": "Fresh G - For The Team (Official Video) feat. Sheff G & Bankroll Buna",
+      "type": "play",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 0,
+      "volume": 1
+    },
+    {
+      "at": "0:37:21",
+      "muted": false,
+      "t": 2241151,
+      "title": "Season 25 - Shotta's.",
+      "type": "track",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 1.4,
+      "volume": 1
+    },
+    {
+      "at": "0:39:42",
+      "muted": false,
+      "t": 2382487,
+      "title": "Season 25 - Shotta's.",
+      "type": "pause",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 142.7,
+      "volume": 1
+    },
+    {
+      "at": "0:39:42",
+      "muted": false,
+      "t": 2382487,
+      "title": "Season 25 - Shotta's.",
+      "type": "ended",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 142.7,
+      "volume": 1
+    },
+    {
+      "at": "0:39:42",
+      "muted": false,
+      "t": 2382591,
+      "title": "Season 25 - Shotta's.",
+      "type": "play",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 0,
+      "volume": 1
+    },
+    {
+      "at": "0:39:45",
+      "muted": false,
+      "t": 2385052,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "track",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 2.4,
+      "volume": 1
+    },
+    {
+      "at": "0:41:52",
+      "muted": false,
+      "t": 2512679,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "pause",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 130,
+      "volume": 1
+    },
+    {
+      "at": "1:01:27",
+      "muted": false,
+      "t": 3687595,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "play",
+      "videoId": "dr_qHUGAcAU",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "1:01:29",
+      "muted": false,
+      "t": 3689743,
+      "title": "The Curse - Indra & Ashura Suite (Naruto OST Compilation)",
+      "type": "track",
+      "videoId": "dr_qHUGAcAU",
+      "videoTime": 2,
+      "volume": 2
+    },
+    {
+      "at": "1:07:03",
+      "muted": false,
+      "t": 4023899,
+      "title": "The Curse - Indra & Ashura Suite (Naruto OST Compilation)",
+      "type": "pause",
+      "videoId": "dr_qHUGAcAU",
+      "videoTime": 336.1,
+      "volume": 2
+    },
+    {
+      "at": "1:10:29",
+      "muted": false,
+      "t": 4229437,
+      "title": "The Curse - Indra & Ashura Suite (Naruto OST Compilation)",
+      "type": "play",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "1:10:29",
+      "muted": false,
+      "t": 4229523,
+      "title": "The Curse - Indra & Ashura Suite (Naruto OST Compilation)",
+      "type": "seeked",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2572,
+      "volume": 2
+    },
+    {
+      "at": "1:10:30",
+      "muted": false,
+      "t": 4230769,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "track",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2573.2,
+      "volume": 2
+    },
+    {
+      "at": "1:10:32",
+      "muted": false,
+      "t": 4232547,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "pause",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2575,
+      "volume": 2
+    },
+    {
+      "at": "1:13:41",
+      "muted": false,
+      "t": 4421541,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "play",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2575,
+      "volume": 2
+    },
+    {
+      "at": "1:16:29",
+      "muted": false,
+      "t": 4589050,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "volume",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2742.4,
+      "volume": 8
+    },
+    {
+      "at": "1:16:30",
+      "muted": false,
+      "t": 4590323,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "volume",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2743.7,
+      "volume": 5
+    },
+    {
+      "at": "1:17:46",
+      "muted": false,
+      "t": 4666844,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "volume",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2820.2,
+      "volume": 3
+    },
+    {
+      "at": "1:18:05",
+      "muted": false,
+      "t": 4685906,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "volume",
+      "videoId": "8rMBnhiP8ZU",
+      "videoTime": 2839.3,
+      "volume": 1
+    },
+    {
+      "at": "1:20:28",
+      "muted": false,
+      "t": 4828017,
+      "title": "The Odyssey Main Theme - Extra Extended - Soundtrack by Ludwig Goransson",
+      "type": "play",
+      "videoId": "25ugC5NqV6U",
+      "videoTime": 0,
+      "volume": 1
+    },
+    {
+      "at": "1:20:29",
+      "muted": false,
+      "t": 4829916,
+      "title": "P.T. Adamczyk - Test of Loyalty | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "track",
+      "videoId": "25ugC5NqV6U",
+      "videoTime": 1.8,
+      "volume": 1
+    },
+    {
+      "at": "1:20:31",
+      "muted": false,
+      "t": 4831763,
+      "title": "P.T. Adamczyk - Test of Loyalty | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "volume",
+      "videoId": "25ugC5NqV6U",
+      "videoTime": 4,
+      "volume": 4
+    },
+    {
+      "at": "1:20:33",
+      "muted": false,
+      "t": 4833940,
+      "title": "P.T. Adamczyk - Test of Loyalty | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "volume",
+      "videoId": "25ugC5NqV6U",
+      "videoTime": 6.2,
+      "volume": 5
+    },
+    {
+      "at": "1:23:27",
+      "muted": false,
+      "t": 5007425,
+      "title": "P.T. Adamczyk - Test of Loyalty | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "pause",
+      "videoId": "25ugC5NqV6U",
+      "videoTime": 179.6,
+      "volume": 2
+    },
+    {
+      "at": "1:23:27",
+      "muted": false,
+      "t": 5007425,
+      "title": "P.T. Adamczyk - Test of Loyalty | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "ended",
+      "videoId": "25ugC5NqV6U",
+      "videoTime": 179.6,
+      "volume": 2
+    },
+    {
+      "at": "1:23:27",
+      "muted": false,
+      "t": 5007539,
+      "title": "P.T. Adamczyk - Test of Loyalty | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "play",
+      "videoId": "a9dNpk9G5h0",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:23:29",
+      "muted": false,
+      "t": 5009017,
+      "title": "P.T. Adamczyk - Never Looking Back | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "track",
+      "videoId": "a9dNpk9G5h0",
+      "videoTime": 1.4,
+      "volume": 3
+    },
+    {
+      "at": "1:27:16",
+      "muted": false,
+      "t": 5236158,
+      "title": "P.T. Adamczyk - Never Looking Back | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "pause",
+      "videoId": "a9dNpk9G5h0",
+      "videoTime": 228.4,
+      "volume": 3
+    },
+    {
+      "at": "1:27:16",
+      "muted": false,
+      "t": 5236158,
+      "title": "P.T. Adamczyk - Never Looking Back | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "ended",
+      "videoId": "a9dNpk9G5h0",
+      "videoTime": 228.4,
+      "volume": 3
+    },
+    {
+      "at": "1:27:16",
+      "muted": false,
+      "t": 5236265,
+      "title": "P.T. Adamczyk - Never Looking Back | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "play",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:27:17",
+      "muted": false,
+      "t": 5237957,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "track",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 1.6,
+      "volume": 3
+    },
+    {
+      "at": "1:31:31",
+      "muted": false,
+      "t": 5491722,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "pause",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 255.1,
+      "volume": 3
+    },
+    {
+      "at": "1:31:31",
+      "muted": false,
+      "t": 5491722,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "ended",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 255.1,
+      "volume": 3
+    },
+    {
+      "at": "1:31:31",
+      "muted": false,
+      "t": 5491815,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:31:33",
+      "muted": false,
+      "t": 5493914,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "track",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 2,
+      "volume": 3
+    },
+    {
+      "at": "1:39:43",
+      "muted": false,
+      "t": 5983397,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 3
+    },
+    {
+      "at": "1:39:43",
+      "muted": false,
+      "t": 5983397,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "ended",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 3
+    },
+    {
+      "at": "1:39:43",
+      "muted": false,
+      "t": 5983515,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:39:45",
+      "muted": false,
+      "t": 5985125,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "track",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 1.5,
+      "volume": 3
+    },
+    {
+      "at": "1:42:12",
+      "muted": false,
+      "t": 6132506,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "pause",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 3
+    },
+    {
+      "at": "1:42:12",
+      "muted": false,
+      "t": 6132507,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "ended",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 3
+    },
+    {
+      "at": "1:42:12",
+      "muted": false,
+      "t": 6132616,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "play",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:42:14",
+      "muted": false,
+      "t": 6134968,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "track",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 2.2,
+      "volume": 3
+    },
+    {
+      "at": "1:46:37",
+      "muted": false,
+      "t": 6397513,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "pause",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 264.6,
+      "volume": 3
+    },
+    {
+      "at": "1:46:37",
+      "muted": false,
+      "t": 6397513,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "ended",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 264.6,
+      "volume": 3
+    },
+    {
+      "at": "1:46:37",
+      "muted": false,
+      "t": 6397613,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "play",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:46:39",
+      "muted": false,
+      "t": 6399230,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "track",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 1.5,
+      "volume": 3
+    },
+    {
+      "at": "1:50:21",
+      "muted": false,
+      "t": 6621360,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "play",
+      "videoId": "Cjp6RVrOOW0",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "1:50:23",
+      "muted": false,
+      "t": 6623030,
+      "title": "Aaron Smith - Dancin (KRONO Remix) - Lyrics",
+      "type": "track",
+      "videoId": "Cjp6RVrOOW0",
+      "videoTime": 1.5,
+      "volume": 2
+    },
+    {
+      "at": "1:50:26",
+      "muted": false,
+      "t": 6626760,
+      "title": "Aaron Smith - Dancin (KRONO Remix) - Lyrics",
+      "type": "play",
+      "videoId": "kDOJkDDQkIg",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:50:29",
+      "muted": false,
+      "t": 6629031,
+      "title": "Cyberpunk 2077: Phantom Liberty - The Killing Moon (Theme)",
+      "type": "track",
+      "videoId": "kDOJkDDQkIg",
+      "videoTime": 2.1,
+      "volume": 3
+    },
+    {
+      "at": "1:58:40",
+      "muted": false,
+      "t": 7120862,
+      "title": "Cyberpunk 2077: Phantom Liberty - The Killing Moon (Theme)",
+      "type": "pause",
+      "videoId": "kDOJkDDQkIg",
+      "videoTime": 494,
+      "volume": 3
+    },
+    {
+      "at": "1:58:40",
+      "muted": false,
+      "t": 7120862,
+      "title": "Cyberpunk 2077: Phantom Liberty - The Killing Moon (Theme)",
+      "type": "ended",
+      "videoId": "kDOJkDDQkIg",
+      "videoTime": 494,
+      "volume": 3
+    },
+    {
+      "at": "1:58:41",
+      "muted": false,
+      "t": 7121000,
+      "title": "Cyberpunk 2077: Phantom Liberty - The Killing Moon (Theme)",
+      "type": "play",
+      "videoId": "sdAWVLdEDZk",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "1:58:43",
+      "muted": false,
+      "t": 7123027,
+      "title": "Cyberpunk 2077: Phantom Liberty - Get It Together (Theme)",
+      "type": "track",
+      "videoId": "sdAWVLdEDZk",
+      "videoTime": 1.9,
+      "volume": 3
+    },
+    {
+      "at": "1:58:50",
+      "muted": false,
+      "t": 7130913,
+      "title": "Cyberpunk 2077: Phantom Liberty - Get It Together (Theme)",
+      "type": "pause",
+      "videoId": "sdAWVLdEDZk",
+      "videoTime": 9.8,
+      "volume": 3
+    },
+    {
+      "at": "2:01:18",
+      "muted": false,
+      "t": 7278573,
+      "title": "Cyberpunk 2077: Phantom Liberty - Get It Together (Theme)",
+      "type": "play",
+      "videoId": "oiKj0Z_Xnjc",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "2:01:20",
+      "muted": false,
+      "t": 7280068,
+      "title": "Stromae - papaoutai (Official Video)",
+      "type": "track",
+      "videoId": "oiKj0Z_Xnjc",
+      "videoTime": 1.4,
+      "volume": 2
+    },
+    {
+      "at": "2:01:22",
+      "muted": false,
+      "t": 7282662,
+      "title": "Stromae - papaoutai (Official Video)",
+      "type": "volume",
+      "videoId": "oiKj0Z_Xnjc",
+      "videoTime": 4,
+      "volume": 14
+    },
+    {
+      "at": "2:01:29",
+      "muted": false,
+      "t": 7289300,
+      "title": "Stromae - papaoutai (Official Video)",
+      "type": "volume",
+      "videoId": "oiKj0Z_Xnjc",
+      "videoTime": 10.6,
+      "volume": 14
+    },
+    {
+      "at": "2:01:54",
+      "muted": false,
+      "t": 7314772,
+      "title": "Stromae - papaoutai (Official Video)",
+      "type": "volume",
+      "videoId": "oiKj0Z_Xnjc",
+      "videoTime": 36.1,
+      "volume": 1
+    },
+    {
+      "at": "2:03:05",
+      "muted": false,
+      "t": 7385420,
+      "title": "Stromae - papaoutai (Official Video)",
+      "type": "pause",
+      "videoId": "oiKj0Z_Xnjc",
+      "videoTime": 106.7,
+      "volume": 2
+    },
+    {
+      "at": "2:03:16",
+      "muted": false,
+      "t": 7396766,
+      "title": "Stromae - papaoutai (Official Video)",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "2:03:19",
+      "muted": false,
+      "t": 7399050,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "track",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 2.1,
+      "volume": 3
+    },
+    {
+      "at": "2:03:20",
+      "muted": false,
+      "t": 7400020,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "volume",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 3.1,
+      "volume": 5
+    },
+    {
+      "at": "2:03:20",
+      "muted": false,
+      "t": 7400968,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 4,
+      "volume": 5
+    },
+    {
+      "at": "2:03:21",
+      "muted": false,
+      "t": 7401079,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 52.8,
+      "volume": 5
+    },
+    {
+      "at": "2:03:21",
+      "muted": false,
+      "t": 7401141,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "seeked",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 52.8,
+      "volume": 5
+    },
+    {
+      "at": "2:03:21",
+      "muted": false,
+      "t": 7401666,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 53.2,
+      "volume": 5
+    },
+    {
+      "at": "2:03:21",
+      "muted": false,
+      "t": 7401948,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 5.6,
+      "volume": 5
+    },
+    {
+      "at": "2:03:22",
+      "muted": false,
+      "t": 7402015,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "seeked",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 5.6,
+      "volume": 5
+    },
+    {
+      "at": "2:03:35",
+      "muted": false,
+      "t": 7415447,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 19,
+      "volume": 5
+    },
+    {
+      "at": "2:03:35",
+      "muted": false,
+      "t": 7415601,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 4.9,
+      "volume": 5
+    },
+    {
+      "at": "2:03:35",
+      "muted": false,
+      "t": 7415663,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "seeked",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 4.9,
+      "volume": 5
+    },
+    {
+      "at": "2:03:36",
+      "muted": false,
+      "t": 7416596,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "volume",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 5.7,
+      "volume": 7
+    },
+    {
+      "at": "2:11:42",
+      "muted": false,
+      "t": 7902337,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 5
+    },
+    {
+      "at": "2:11:42",
+      "muted": false,
+      "t": 7902337,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "ended",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 5
+    },
+    {
+      "at": "2:11:42",
+      "muted": false,
+      "t": 7902451,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:11:44",
+      "muted": false,
+      "t": 7904405,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "track",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 1.8,
+      "volume": 5
+    },
+    {
+      "at": "2:11:49",
+      "muted": false,
+      "t": 7909617,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:11:51",
+      "muted": false,
+      "t": 7911027,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "track",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 1.2,
+      "volume": 5
+    },
+    {
+      "at": "2:20:01",
+      "muted": false,
+      "t": 8401412,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 5
+    },
+    {
+      "at": "2:20:01",
+      "muted": false,
+      "t": 8401413,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "ended",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 5
+    },
+    {
+      "at": "2:20:01",
+      "muted": false,
+      "t": 8401531,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:20:03",
+      "muted": false,
+      "t": 8403266,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "track",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 1.6,
+      "volume": 5
+    },
+    {
+      "at": "2:22:30",
+      "muted": false,
+      "t": 8550745,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "pause",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 5
+    },
+    {
+      "at": "2:22:30",
+      "muted": false,
+      "t": 8550745,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "ended",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 5
+    },
+    {
+      "at": "2:22:30",
+      "muted": false,
+      "t": 8550849,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "play",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:22:33",
+      "muted": false,
+      "t": 8553026,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "track",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 2.1,
+      "volume": 5
+    },
+    {
+      "at": "2:23:12",
+      "muted": false,
+      "t": 8592985,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "play",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 0,
+      "volume": 4
+    },
+    {
+      "at": "2:23:15",
+      "muted": false,
+      "t": 8595031,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "track",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 1.8,
+      "volume": 4
+    },
+    {
+      "at": "2:23:15",
+      "muted": false,
+      "t": 8595664,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "volume",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 2.4,
+      "volume": 8
+    },
+    {
+      "at": "2:23:19",
+      "muted": false,
+      "t": 8599213,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "volume",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 6,
+      "volume": 6
+    },
+    {
+      "at": "2:23:25",
+      "muted": false,
+      "t": 8605712,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "volume",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 12.5,
+      "volume": 4
+    },
+    {
+      "at": "2:27:28",
+      "muted": false,
+      "t": 8848405,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "pause",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 255.1,
+      "volume": 4
+    },
+    {
+      "at": "2:27:28",
+      "muted": false,
+      "t": 8848406,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "ended",
+      "videoId": "48_aXtjMxyg",
+      "videoTime": 255.1,
+      "volume": 4
+    },
+    {
+      "at": "2:27:28",
+      "muted": false,
+      "t": 8848518,
+      "title": "P.T. Adamczyk - Just Another Weapon | Cyberpunk 2077: Phantom Liberty (Original Score)",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:27:30",
+      "muted": false,
+      "t": 8850100,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "track",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 1.3,
+      "volume": 5
+    },
+    {
+      "at": "2:35:40",
+      "muted": false,
+      "t": 9340400,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 5
+    },
+    {
+      "at": "2:35:40",
+      "muted": false,
+      "t": 9340400,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "ended",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 5
+    },
+    {
+      "at": "2:35:40",
+      "muted": false,
+      "t": 9340512,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:35:42",
+      "muted": false,
+      "t": 9342455,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "track",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 1.9,
+      "volume": 5
+    },
+    {
+      "at": "2:38:09",
+      "muted": false,
+      "t": 9489480,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "pause",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 5
+    },
+    {
+      "at": "2:38:09",
+      "muted": false,
+      "t": 9489480,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "ended",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 5
+    },
+    {
+      "at": "2:38:09",
+      "muted": false,
+      "t": 9489584,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "play",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:38:11",
+      "muted": false,
+      "t": 9491100,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "track",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 1.5,
+      "volume": 5
+    },
+    {
+      "at": "2:42:34",
+      "muted": false,
+      "t": 9754437,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "pause",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 264.6,
+      "volume": 5
+    },
+    {
+      "at": "2:42:34",
+      "muted": false,
+      "t": 9754437,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "ended",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 264.6,
+      "volume": 5
+    },
+    {
+      "at": "2:42:34",
+      "muted": false,
+      "t": 9754529,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "play",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 0,
+      "volume": 5
+    },
+    {
+      "at": "2:42:36",
+      "muted": false,
+      "t": 9756178,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "track",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 1.5,
+      "volume": 5
+    },
+    {
+      "at": "2:44:24",
+      "muted": false,
+      "t": 9864726,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "pause",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 110.1,
+      "volume": 5
+    },
+    {
+      "at": "2:45:20",
+      "muted": false,
+      "t": 9920758,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "play",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 110.1,
+      "volume": 5
+    },
+    {
+      "at": "2:45:21",
+      "muted": false,
+      "t": 9921621,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "volume",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 110.8,
+      "volume": 7
+    },
+    {
+      "at": "2:48:41",
+      "muted": false,
+      "t": 10121516,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "pause",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 310.5,
+      "volume": 3
+    },
+    {
+      "at": "2:48:41",
+      "muted": false,
+      "t": 10121516,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "ended",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 310.5,
+      "volume": 3
+    },
+    {
+      "at": "2:48:41",
+      "muted": false,
+      "t": 10121647,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "play",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "2:48:43",
+      "muted": false,
+      "t": 10123505,
+      "title": "Season 25 - Shotta's.",
+      "type": "track",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 1.7,
+      "volume": 2
+    },
+    {
+      "at": "2:51:04",
+      "muted": false,
+      "t": 10264570,
+      "title": "Season 25 - Shotta's.",
+      "type": "pause",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 142.7,
+      "volume": 2
+    },
+    {
+      "at": "2:51:04",
+      "muted": false,
+      "t": 10264570,
+      "title": "Season 25 - Shotta's.",
+      "type": "ended",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 142.7,
+      "volume": 2
+    },
+    {
+      "at": "2:51:04",
+      "muted": false,
+      "t": 10264667,
+      "title": "Season 25 - Shotta's.",
+      "type": "play",
+      "videoId": "Cjp6RVrOOW0",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "2:51:06",
+      "muted": false,
+      "t": 10266268,
+      "title": "Aaron Smith - Dancin (KRONO Remix) - Lyrics",
+      "type": "track",
+      "videoId": "Cjp6RVrOOW0",
+      "videoTime": 1.5,
+      "volume": 2
+    },
+    {
+      "at": "2:52:45",
+      "muted": false,
+      "t": 10365342,
+      "title": "Aaron Smith - Dancin (KRONO Remix) - Lyrics",
+      "type": "pause",
+      "videoId": "Cjp6RVrOOW0",
+      "videoTime": 100.6,
+      "volume": 2
+    },
+    {
+      "at": "3:28:49",
+      "muted": false,
+      "t": 12529275,
+      "title": "Aaron Smith - Dancin (KRONO Remix) - Lyrics",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "3:28:51",
+      "muted": false,
+      "t": 12531184,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "track",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 1.8,
+      "volume": 3
+    },
+    {
+      "at": "3:37:00",
+      "muted": false,
+      "t": 13020919,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "pause",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 3
+    },
+    {
+      "at": "3:37:00",
+      "muted": false,
+      "t": 13020919,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "ended",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 491.5,
+      "volume": 3
+    },
+    {
+      "at": "3:37:01",
+      "muted": false,
+      "t": 13021038,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "3:37:03",
+      "muted": false,
+      "t": 13023180,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "track",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 2,
+      "volume": 3
+    },
+    {
+      "at": "3:39:30",
+      "muted": false,
+      "t": 13170029,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "pause",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 3
+    },
+    {
+      "at": "3:39:30",
+      "muted": false,
+      "t": 13170030,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "ended",
+      "videoId": "PPogqE-0QBk",
+      "videoTime": 148.8,
+      "volume": 3
+    },
+    {
+      "at": "3:39:30",
+      "muted": false,
+      "t": 13170139,
+      "title": "Harry Potter & the Deathly Hallows, Pt. 2 Soundtrack | Lily’s Theme - Alexandre Desplat | WaterTower",
+      "type": "play",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "3:39:32",
+      "muted": false,
+      "t": 13172182,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "track",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 1.9,
+      "volume": 3
+    },
+    {
+      "at": "3:43:54",
+      "muted": false,
+      "t": 13434900,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "pause",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 264.6,
+      "volume": 3
+    },
+    {
+      "at": "3:43:54",
+      "muted": false,
+      "t": 13434900,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "ended",
+      "videoId": "TbXLFwv3NRU",
+      "videoTime": 264.6,
+      "volume": 3
+    },
+    {
+      "at": "3:43:54",
+      "muted": false,
+      "t": 13434995,
+      "title": "Attack On Titan: Levi's Pain - Piano Cover ( Omake-Pfadlib )",
+      "type": "play",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "3:43:57",
+      "muted": false,
+      "t": 13437182,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "track",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 2.1,
+      "volume": 3
+    },
+    {
+      "at": "3:49:05",
+      "muted": false,
+      "t": 13745542,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "pause",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 310.5,
+      "volume": 3
+    },
+    {
+      "at": "3:49:05",
+      "muted": false,
+      "t": 13745542,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "ended",
+      "videoId": "iKbjmg_lSOk",
+      "videoTime": 310.5,
+      "volume": 3
+    },
+    {
+      "at": "3:49:05",
+      "muted": false,
+      "t": 13745658,
+      "title": "AKAME GA KILL - Le chant de Roma ~ 「アカメが斬る! OST」 | FULL EPIC VERSION",
+      "type": "play",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "3:49:07",
+      "muted": false,
+      "t": 13747181,
+      "title": "Season 25 - Shotta's.",
+      "type": "track",
+      "videoId": "n-gjrkjAds8",
+      "videoTime": 1.4,
+      "volume": 2
+    },
+    {
+      "at": "3:49:28",
+      "muted": false,
+      "t": 13768386,
+      "title": "Season 25 - Shotta's.",
+      "type": "play",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "3:49:30",
+      "muted": false,
+      "t": 13770181,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "track",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 1.7,
+      "volume": 3
+    },
+    {
+      "at": "3:57:40",
+      "muted": false,
+      "t": 14260091,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "seeked",
+      "videoId": "l2BbttZJCpc",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "4:03:38",
+      "muted": false,
+      "t": 14618885,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "play",
+      "videoId": "-jm-OujiGYk",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "4:03:40",
+      "muted": false,
+      "t": 14620185,
+      "title": "Cyberpunk 2077 - Outsider No More (Extended soundtrack version)",
+      "type": "track",
+      "videoId": "-jm-OujiGYk",
+      "videoTime": 1.2,
+      "volume": 2
+    },
+    {
+      "at": "4:03:41",
+      "muted": false,
+      "t": 14621063,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "play",
+      "videoId": "BqGBHS9uOLs",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "4:03:41",
+      "muted": false,
+      "t": 14621094,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "volume",
+      "videoId": "BqGBHS9uOLs",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "4:03:43",
+      "muted": false,
+      "t": 14623185,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "track",
+      "videoId": "-jm-OujiGYk",
+      "videoTime": 2,
+      "volume": 2
+    },
+    {
+      "at": "4:03:44",
+      "muted": false,
+      "t": 14624199,
+      "title": "YouTube",
+      "type": "track",
+      "videoId": "",
+      "videoTime": 3,
+      "volume": 2
+    },
+    {
+      "at": "4:03:44",
+      "muted": false,
+      "t": 14624662,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "play",
+      "videoId": "-jm-OujiGYk",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "4:03:46",
+      "muted": false,
+      "t": 14626773,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "volume",
+      "videoId": "-jm-OujiGYk",
+      "videoTime": 2,
+      "volume": 11
+    },
+    {
+      "at": "4:04:05",
+      "muted": false,
+      "t": 14645918,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "volume",
+      "videoId": "-jm-OujiGYk",
+      "videoTime": 21.1,
+      "volume": 23
+    },
+    {
+      "at": "4:04:50",
+      "muted": false,
+      "t": 14690557,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "volume",
+      "videoId": "-jm-OujiGYk",
+      "videoTime": 65.8,
+      "volume": 2
+    },
+    {
+      "at": "4:05:07",
+      "muted": false,
+      "t": 14707296,
+      "title": "Sexion d'Assaut - Balader (Clip officiel)",
+      "type": "play",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 0,
+      "volume": 3
+    },
+    {
+      "at": "4:05:09",
+      "muted": false,
+      "t": 14709183,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "track",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 1.8,
+      "volume": 3
+    },
+    {
+      "at": "4:05:39",
+      "muted": false,
+      "t": 14739716,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "pause",
+      "videoId": "Tk20thb6z-g",
+      "videoTime": 32.3,
+      "volume": 3
+    },
+    {
+      "at": "4:11:48",
+      "muted": false,
+      "t": 15108014,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "play",
+      "videoId": "L4VyM4qsP5M",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "4:11:48",
+      "muted": false,
+      "t": 15108054,
+      "title": "Booba - É.L.É.P.H.A.N.T (Audio)",
+      "type": "volume",
+      "videoId": "L4VyM4qsP5M",
+      "videoTime": 0,
+      "volume": 2
+    },
+    {
+      "at": "4:11:50",
+      "muted": false,
+      "t": 15110260,
+      "title": "[FREE] Drill Type Beat \"Lobby\" | UK Drill Type Beat x NY Drill Type Beat | Drill Instrumental 2026",
+      "type": "track",
+      "videoId": "L4VyM4qsP5M",
+      "videoTime": 2.1,
+      "volume": 2
+    },
+    {
+      "at": "4:13:02",
+      "muted": false,
+      "t": 15182472,
+      "title": "[FREE] Drill Type Beat \"Lobby\" | UK Drill Type Beat x NY Drill Type Beat | Drill Instrumental 2026",
+      "type": "pause",
+      "videoId": "L4VyM4qsP5M",
+      "videoTime": 74.3,
+      "volume": 2
+    }
+  ]
+}
